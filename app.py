@@ -121,5 +121,5 @@ plt.close(fig)
 
 # 5. Thong tin nguoi tao
 st.divider()
-st.caption("Người tạo ứng dụng: [HỌ VÀ TÊN CỦA BẠN]")
+st.caption("Người tạo ứng dụng: [Nguyễn Hữu Nga]")
 st.caption("MSSV: [051208009879]")
